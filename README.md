@@ -188,7 +188,7 @@ flowchart TB
     Islands --> WASM
     Islands <--> Fn
     Fn --- D1
-    Fn -.- sampled logs .-> Logs
+    Fn -. sampled logs .-> Logs
     Fn --- KV
     Fn --- R2
     Data -. post-deploy content mirror .-> Supabase[(Supabase)]
